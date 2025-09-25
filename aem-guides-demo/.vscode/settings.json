@@ -1,0 +1,4 @@
+{
+    "aemsync.port": 4506,
+    "aemsync.server": "http://localhost:4506"
+}
